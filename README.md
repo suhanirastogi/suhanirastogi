@@ -40,7 +40,6 @@ Here are some ideas to get you started:
 - 🚀 Building projects and exploring new technologies
 - 🎯 Working towards becoming a better developer
 
-<h3 align="center">A passionate frontend developer from India</h3>
 
 
 
